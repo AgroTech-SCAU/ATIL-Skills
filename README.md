@@ -27,7 +27,7 @@ AgroTech Innovation Lab 统一维护的 AI Agent Skills 集合
 | Skill | 功能 | 入口 |
 | --- | --- | --- |
 | [agrotech-notices](skills/agrotech-notices/README.md) | 20 类纯文本通知与回复，覆盖成员管理、日常协作、物资订购和活动招募；所有成稿均不加粗 | [SKILL.md](skills/agrotech-notices/SKILL.md) · [成员与项目模板](skills/agrotech-notices/references/templates.md) · [日常组织模板](skills/agrotech-notices/references/daily-notices.md) |
-| [report-briefing](skills/report-briefing/README.md) | 将零散信息整理为事前安排、进展或结果汇报；采用分级标题和章节分隔线，保持目标、分工、执行和成果逐项对应，缺项保留占位 | [SKILL.md](skills/report-briefing/SKILL.md) · [事前安排模板](skills/report-briefing/references/field-plan-template.md) · [事后汇报模板](skills/report-briefing/references/completion-report-template.md) · [会议依据](skills/report-briefing/references/meeting-basis.md) |
+| [report-briefing](skills/report-briefing/README.md) | 将零散信息整理为事前安排、进展或结果汇报；采用分级标题和章节分隔线，保持目标、分工和成果逐项对应，缺项保留占位 | [SKILL.md](skills/report-briefing/SKILL.md) · [事前安排模板](skills/report-briefing/references/field-plan-template.md) · [事后汇报模板](skills/report-briefing/references/completion-report-template.md) · [会议依据](skills/report-briefing/references/meeting-basis.md) |
 
 每个 Skill 都使用自己的 `SKILL.md`、参考材料与必要配置，新增 Skill 不应把文件直接散放在仓库根目录
 
@@ -71,9 +71,9 @@ cp -R "ATIL-Skills/skills/$skill_name" "$codex_root/skills/"
 工作汇报与现场安排：
 
 ```text
-用 $report-briefing 帮我把下面的信息整理成现场安排，使用 1.、1.1.、1.1.1. 分级标题
+用 $report-briefing 按六节事前安排模板整理下面的现场实验安排
 文档标题后、一级章节之间加 ---，末尾不再总结
-目标、分工、执行和成果按同一任务顺序对应，缺项留具体占位，不补造事实
+目标、分工和成果按同一任务顺序对应，缺项留具体占位，不补造事实
 【粘贴本次时间、地点、人员、设备和任务信息】
 ```
 
